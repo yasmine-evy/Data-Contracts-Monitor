@@ -46,12 +46,6 @@ The cleaner reads every JSONL file in `data/raw/`, removes duplicate or unusable
 data/cleaned/cleaned_items.jsonl
 ```
 
-To run all project tests, including collection and cleaning tests:
-
-```bash
-python -m pytest -q
-```
-
 ## Categorize collected data
 
 Run the classifier after the cleaning stage:
@@ -167,6 +161,12 @@ Test the website data export:
 
 ```bash
 python -m pytest -q tests/test_export_site_data.py
+```
+
+To run all project tests :
+
+```bash
+python -m pytest -q
 ```
 
 Open the site locally (a small local server is needed so the browser can read the JSON file):

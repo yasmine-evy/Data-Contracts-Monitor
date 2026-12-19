@@ -8,8 +8,8 @@ github_releases:
     - repo: gabledata/recap
       name: Gable (recap)
       tool: Gable
-    - repo: entropy-data/entropy-data-ce
-      name: Data Mesh Manager (Entropy Data)
+    - repo: entropy-data/entropy-data-sdk
+      name: Entropy Data SDK
       tool: Data Mesh Manager
     - repo: schemathesis/schemathesis
       name: Schemathesis

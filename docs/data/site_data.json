@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:33:07+00:00",
+ "generated_at": "2026-12-19T23:01:11+00:00",
  "items": [
   {
    "id": "da346615b5e2c031556b7f15f2bd572fd27af36dbbfed00051c2a07f51bd3592",
@@ -1548,6 +1548,18 @@
    "published_at": "2026-11-07T10:40:43Z",
    "author": "edward",
    "text": ""
+  },
+  {
+   "id": "0b1bfc66d8d3c410617349823961a2106af2f07f0b32c2cc1ba7f15bce3569a8",
+   "source_type": "github_release",
+   "source_name": "entropy-data/entropy-data-sdk",
+   "tool": "Data Mesh Manager",
+   "category": "Nouvelles versions",
+   "title": "0.4.0",
+   "url": "https://github.com/entropy-data/entropy-data-sdk/releases/tag/0.4.0",
+   "published_at": "2026-11-06T19:37:13Z",
+   "author": "andredlng",
+   "text": "What's Changed Assets created in Entropy Data before their platform object are updated instead of duplicated. When no asset exists under the provider's id , the assets synchronizer looks for one with the same info.source and info.sourceId (the asset's id when info.sourceId is empty), then for one with the same info.source and info.qualifiedName (ignoring case) and no info.sourceId yet. A found ass"
   },
   {
    "id": "e6b1a4f6975488b2140fb4b0ad87fde1b2f84e1c4a67ef039c18ffa6d5967f21",
@@ -4540,6 +4552,20 @@
  ],
  "alerts": [
   {
+   "triggered_at": "2026-12-19T22:59:05.482813+00:00",
+   "rule_name": "releases_github",
+   "title": "0.4.0",
+   "url": "https://github.com/entropy-data/entropy-data-sdk/releases/tag/0.4.0",
+   "tool": "Data Mesh Manager"
+  },
+  {
+   "triggered_at": "2026-12-19T22:59:05.482813+00:00",
+   "rule_name": "keyword_breaking",
+   "title": "0.4.0",
+   "url": "https://github.com/entropy-data/entropy-data-sdk/releases/tag/0.4.0",
+   "tool": "Data Mesh Manager"
+  },
+  {
    "triggered_at": "2026-12-19T22:15:58.103025+00:00",
    "rule_name": "releases_github",
    "title": "Release 4.36.3",
@@ -4663,20 +4689,6 @@
    "rule_name": "releases_github",
    "title": "Release 4.34.0",
    "url": "https://github.com/schemathesis/schemathesis/releases/tag/v4.34.0",
-   "tool": "Schemathesis"
-  },
-  {
-   "triggered_at": "2026-12-19T22:15:58.103025+00:00",
-   "rule_name": "releases_github",
-   "title": "Release 4.33.4",
-   "url": "https://github.com/schemathesis/schemathesis/releases/tag/v4.33.4",
-   "tool": "Schemathesis"
-  },
-  {
-   "triggered_at": "2026-12-19T22:15:58.103025+00:00",
-   "rule_name": "releases_github",
-   "title": "Release 4.33.3",
-   "url": "https://github.com/schemathesis/schemathesis/releases/tag/v4.33.3",
    "tool": "Schemathesis"
   }
  ]
