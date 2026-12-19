@@ -117,6 +117,36 @@ Run the analysis tests:
 python -m pytest -q tests/test_analysis.py
 ```
 
+## Store data and generate alerts
+
+The warehouse and alerting stage stores the cleaned articles in SQLite and evaluates the configured monitoring rules.
+
+Create or update the warehouse:
+
+```bash
+python -m warehouse.ingest --input data/cleaned/cleaned_items.jsonl
+```
+
+By default, the warehouse is stored in `data/warehouse.db`.
+
+Run the alert rules in dry-run mode:
+
+```bash
+python -m alerts.runner
+```
+
+The alert runner is dry-run by default. Sending real email notifications requires a separate explicit option:
+
+```bash
+python -m alerts.runner --send
+```
+
+Run the warehouse and alert tests:
+
+```bash
+python -m pytest -q tests/test_warehouse_ingest.py tests/test_alerts.py
+```
+
 ## Website
 
 The website is a static page in `docs/` (HTML, CSS, JavaScript). It reads `docs/data/site_data.json`, which is exported from the SQLite database.
@@ -128,9 +158,15 @@ python -m collector.run --source all --out data/raw
 python -m cleaning.clean_data
 python -m classifier.classify
 python -m analysis.analyze
-python -m warehouse.ingest
+python -m warehouse.ingest --input data/cleaned/cleaned_items.jsonl
 python -m alerts.runner
 python -m web.export_site_data
+```
+
+Test the website data export:
+
+```bash
+python -m pytest -q tests/test_export_site_data.py
 ```
 
 Open the site locally (a small local server is needed so the browser can read the JSON file):
