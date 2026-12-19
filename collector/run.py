@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import socket
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -21,6 +22,7 @@ from .validation import validate_item
 LOGGER = logging.getLogger(__name__)
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 UTC = timezone.utc
+socket.setdefaulttimeout(20)
 
 
 def load_sources(path: Path | None = None) -> dict[str, Any]:

@@ -1,0 +1,37 @@
+/* Style du site : simple et sobre */
+:root { --bleu: #1e3a5f; --lien: #1a56a0; --gris: #666; --trait: #d9d9d9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #222; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.55; }
+
+header { background: var(--bleu); color: #fff; padding: 32px 20px; }
+header h1, header p, main { max-width: 900px; margin-left: auto; margin-right: auto; }
+header h1 { margin-top: 0; margin-bottom: 8px; font-size: 28px; }
+header p { margin-top: 0; margin-bottom: 0; color: #cfd8e3; }
+
+main { padding: 10px 20px 30px; }
+h2 { font-size: 20px; color: var(--bleu); margin: 40px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--trait); }
+
+.erreur, .alerte { background: #f5f5f5; border-left: 3px solid var(--bleu); padding: 10px 14px; margin-top: 20px; }
+
+.stats { display: flex; flex-wrap: wrap; margin-top: 24px; border: 1px solid var(--trait); }
+.stat { flex: 1 1 150px; padding: 14px; text-align: center; color: var(--gris); font-size: 14px; border-right: 1px solid var(--trait); }
+.stat:last-child { border-right: none; }
+.stat b { display: block; font-size: 30px; color: var(--bleu); }
+
+.tableau { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 15px; }
+th { text-align: left; background: #f3f3f3; }
+th, td { padding: 8px 10px; border: 1px solid var(--trait); }
+
+.filtres { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+input, select { font-size: 15px; padding: 7px 10px; border: 1px solid #aaa; border-radius: 3px; background: #fff; color: #222; }
+input { flex: 1 1 240px; }
+
+.ligne-alerte, .article { padding: 10px 0; border-bottom: 1px solid var(--trait); }
+.article h3 { margin: 2px 0; font-size: 17px; }
+.article p { margin: 4px 0 0; color: #444; font-size: 15px; }
+a { color: var(--lien); }
+.info { font-size: 13px; color: var(--gris); }
+.badge { display: inline-block; background: #eee; color: #333; border-radius: 3px; padding: 0 6px; font-size: 12px; margin-left: 6px; }
+footer { text-align: center; color: var(--gris); font-size: 13px; padding: 24px; border-top: 1px solid var(--trait); }
+a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--lien); outline-offset: 2px; }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille Data Contracts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Veille Data Contracts</h1>
+  <p>Un site qui collecte automatiquement les nouveautés sur les data contracts : versions d’outils, articles, discussions et publications scientifiques.</p>
+</header>
+
+<main>
+  <div id="message"></div>
+  <div id="derniere-version"></div>
+  <div class="stats" id="stats"></div>
+
+  <h2>Les outils surveillés</h2>
+  <div class="tableau">
+    <table>
+      <thead>
+        <tr><th>Outil</th><th>Dernière version</th><th>Date</th><th>Mentions (total)</th><th>Mentions (7 derniers jours)</th></tr>
+      </thead>
+      <tbody id="outils"></tbody>
+    </table>
+  </div>
+
+  <h2>Alertes récentes</h2>
+  <div id="alertes"></div>
+
+  <h2>Articles et nouvelles</h2>
+  <div class="filtres">
+    <input id="recherche" type="search" placeholder="Rechercher un mot, un outil, un auteur…" aria-label="Rechercher">
+    <select id="categorie" aria-label="Filtrer par catégorie"><option value="">Toutes les catégories</option></select>
+    <select id="outil" aria-label="Filtrer par outil"><option value="">Tous les outils</option></select>
+    <select id="source" aria-label="Filtrer par source">
+      <option value="">Toutes les sources</option>
+      <option value="github_release">Versions GitHub</option>
+      <option value="rss">Blogs (RSS)</option>
+      <option value="hackernews">Hacker News</option>
+      <option value="arxiv">arXiv</option>
+    </select>
+  </div>
+  <p class="info" id="compteur"></p>
+  <div id="liste"></div>
+</main>
+
+<footer id="pied"></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
